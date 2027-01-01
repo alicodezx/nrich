@@ -1,6 +1,6 @@
 # nrich-registry
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/net.croz.nrich/nrich-registry/badge.svg?color=blue)](https://maven-badges.herokuapp.com/maven-central/net.croz.nrich/nrich-registry)
+[![Maven Central](https://img.shields.io/maven-central/v/net.croz.nrich/nrich-registry?color=blue)](https://central.sonatype.com/artifact/net.croz.nrich/nrich-registry)
 
 ## Overview
 

@@ -1,6 +1,6 @@
 # nrich-webmvc
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/net.croz.nrich/nrich-webmvc/badge.svg?color=blue)](https://maven-badges.herokuapp.com/maven-central/net.croz.nrich/nrich-webmvc)
+[![Maven Central](https://img.shields.io/maven-central/v/net.croz.nrich/nrich-webmvc?color=blue)](https://central.sonatype.com/artifact/net.croz.nrich/nrich-webmvc)
 
 ## Overview
 

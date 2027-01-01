@@ -1,6 +1,6 @@
 # nrich-encrypt
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/net.croz.nrich/nrich-encrypt/badge.svg?color=blue)](https://maven-badges.herokuapp.com/maven-central/net.croz.nrich/nrich-encrypt)
+[![Maven Central](https://img.shields.io/maven-central/v/net.croz.nrich/nrich-encrypt?color=blue)](https://central.sonatype.com/artifact/net.croz.nrich/nrich-encrypt)
 
 ## Overview
 

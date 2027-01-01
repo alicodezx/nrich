@@ -1,6 +1,6 @@
 # nrich-form-configuration
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/net.croz.nrich/nrich-form-configuration/badge.svg?color=blue)](https://maven-badges.herokuapp.com/maven-central/net.croz.nrich/nrich-form-configuration)
+[![Maven Central](https://img.shields.io/maven-central/v/net.croz.nrich/nrich-form-configuration?color=blue)](https://central.sonatype.com/artifact/net.croz.nrich/nrich-form-configuration)
 
 ## Overview
 

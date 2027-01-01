@@ -1,6 +1,6 @@
 # nrich-registry-spring-boot-starter
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/net.croz.nrich/nrich-registry-spring-boot-starter/badge.svg?color=blue)](https://maven-badges.herokuapp.com/maven-central/net.croz.nrich/nrich-registry-spring-boot-starter)
+[![Maven Central](https://img.shields.io/maven-central/v/net.croz.nrich/nrich-registry-spring-boot-starter?color=blue)](https://central.sonatype.com/artifact/net.croz.nrich/nrich-registry-spring-boot-starter)
 
 ## Overview
 

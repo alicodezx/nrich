@@ -1,6 +1,6 @@
 # nrich-spring-boot
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/net.croz.nrich/nrich-spring-boot/badge.svg?color=blue)](https://maven-badges.herokuapp.com/maven-central/net.croz.nrich/nrich-spring-boot)
+[![Maven Central](https://img.shields.io/maven-central/v/net.croz.nrich/nrich-spring-boot?color=blue)](https://central.sonatype.com/artifact/net.croz.nrich/nrich-spring-boot)
 
 ## Overview
 

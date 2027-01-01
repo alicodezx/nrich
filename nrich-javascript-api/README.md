@@ -1,6 +1,6 @@
 # nrich-javascript-api
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/net.croz.nrich/nrich-javascript-api/badge.svg?color=blue)](https://maven-badges.herokuapp.com/maven-central/net.croz.nrich/nrich-javascript-api)
+[![Maven Central](https://img.shields.io/maven-central/v/net.croz.nrich/nrich-javascript-api?color=blue)](https://central.sonatype.com/artifact/net.croz.nrich/nrich-javascript-api)
 
 ## Overview
 
